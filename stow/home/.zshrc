@@ -30,7 +30,10 @@ ABBR_USER_ABBREVIATIONS_FILE=~/.abbr
 ABBR_SET_EXPANSION_CURSOR=1
 DEJA_HIGHLIGHT_STYLE='fg=110'
 DEJA_CYCLE_KEY='^[[Z' 
-
+SPACUE_NATIVE=1
+SPACUE_COMPINIT=0
+SPACUE_DISABLED="sudo"
+SPACUE_MAX=50
 # Plugins
 ZPLUGINDIR=$HOME/zsh-plugins
 source $ZPLUGINDIR/zsh-unplugged/zsh-unplugged.zsh
@@ -41,5 +44,6 @@ repos=(
  	Aloxaf/fzf-tab
  	Giammarco-Ferranti/deja
  	michel-kraemer/zsh-patina
+ 	merdanturan/spacue
 )
 plugin-load $repos

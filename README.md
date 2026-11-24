@@ -48,7 +48,7 @@ sudo dnf install stow
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Papitas30/linux-setup-and-configs.git
+git clone --depth 1  https://github.com/Papitas30/linux-setup-and-configs.git
 cd linux-setup-and-configs
 ```
 
