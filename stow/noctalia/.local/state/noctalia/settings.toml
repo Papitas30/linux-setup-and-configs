@@ -250,7 +250,7 @@ video_qp = 0
 video_quality = "ultra"
 
 [plugins]
-enabled = [ "noctalia/screen_recorder", "liamwh/emoji-picker" ]
+enabled = [ "noctalia/screen_recorder", "liamwh/emoji-picker", "thaer99ob/default-apps" ]
 
 [shell]
 clipboard_auto_paste = "ctrl_v"
@@ -260,7 +260,6 @@ date_format = "%A, %b %d"
 font_family = "Noto Sans Mono"
 lang = "en"
 polkit_agent = true
-settings_show_advanced = true
 settings_window_translucent = true
 time_format = "%I:%M %p"
 
@@ -328,12 +327,11 @@ mode = "dark"
 pure_black_dark = true
 shell_mode = "dark"
 source = "community"
-wallpaper_scheme = "m3-content"
+wallpaper_scheme = "m3-tonal-spot"
 
     [theme.templates]
-    builtin_ids = [ "foot", "gtk3", "gtk4", "kcolorscheme", "niri", "qt" ]
-    community_ids = [ "discord", "micro", "heroiclauncher", "prismlauncher", "steam", "fastfetch", "fzf" ]
-    enable_community_templates = false
+    builtin_ids = [ "foot", "gtk3", "gtk4", "kcolorscheme", "niri", "qt", "umbriel" ]
+    community_ids = [ "discord", "micro", "heroiclauncher", "prismlauncher", "steam", "fastfetch", "thunar", "fzf" ]
 
 [wallpaper]
 directory = "/home/diego/Pictures/Wallpapers"

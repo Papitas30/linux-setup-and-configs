@@ -1,18 +1,21 @@
+/* Vollstaendiges Heroic-Theme aus Noctalia-Palette. Community-Template
+   heroiclauncher definiert nur ~35 der ~66 Variablen, die Heroic 2.22 nutzt
+   -> fehlende fielen auf die dunklen :root-Defaults zurueck. */
 body.matugen {
   --accent: #98c379;
   --accent-overlay: #236da9;
-  
+
   --primary: #61afef;
-  --primary-hover: #0c5591;
+  --primary-hover: #324b63;
   --navbar-accent: var(--primary);
-  
-  --background: #1e2127;
-  --body-background: #1e2127;
-  --navbar-background: #282c34;
-  
+
+  --background: #000000;
+  --body-background: #000000;
+  --navbar-background: #0e1219;
+
   --background-darker: var(--background);
   --current-background: var(--body-background);
-  --navbar-active-background: #313640;
+  --navbar-active-background: #161b25;
 
   --gradient-body-background: linear-gradient(
     90deg,
@@ -20,15 +23,15 @@ body.matugen {
     var(--body-background) 64px,
     var(--body-background) 100%
   );
-  
-  --input-background: var(--navbar-background);
-  --modal-background: var(--body-background);
-  --modal-border: var(--body-background);
+
+  --input-background: #0e1219;
+  --modal-background: #000000;
+  --modal-border: #161b25;
 
   --success: #98c379;
-  --success-hover: #3f6524;
+  --success-hover: #42513f;
   --danger: #e06c75;
-  --danger-hover: #83171f;
+  --danger-hover: #58373e;
 
   --text-default: #cdd4e1;
   --text-title: #cdd4e1;
@@ -36,17 +39,74 @@ body.matugen {
   --text-tertiary: #646b79;
   --text-hover: #61afef;
 
-  --text-title: #cdd4e1;
   --action-icon: #cdd4e1;
   --action-icon-hover: #61afef;
-  --action-icon-active: #0c5591;
-  --icons-background: #282c34;
+  --action-icon-active: #324b63;
+  --icons-background: #161b25;
   --icon-disabled: #61afef;
 
   --anticheat-denied: var(--danger);
   --anticheat-broken: var(--accent);
   --anticheat-running: var(--primary);
   --anticheat-supported: var(--success);
-  --anticheat-planned: #c678dd;
-}
+  --anticheat-planned: #646b79;
 
+  /* Von Heroic 2.22 genutzt, fehlte im Community-Template */
+  --status-success: #98c379;
+  --status-success-hover: #42513f;
+  --status-warning: #c678dd;
+  --status-warning-hover: #503b5d;
+  --status-danger: #e06c75;
+  --status-danger-hover: #58373e;
+  --status-default: #61afef;
+  --status-info: #61afef;
+  --status-denied: #e06c75;
+
+  --brand-primary: #61afef;
+  --brand-primary-hover: #324b63;
+  --brand-secondary: #c678dd;
+  --brand-text-01: #1e2127;
+  --brand-text-02: #e091f7;
+
+  --neutral-01: #646b79;
+  --neutral-02: #000000;
+  --neutral-03: #06090f;
+  --neutral-04: #61afef;
+  --neutral-05: #646b79;
+  --neutral-06: #cdd4e1;
+  --neutral-07: #161b25;
+  --neutral-08: #1e242f;
+
+  --background-light: #06090f;
+  --background-lighter: #161b25;
+  --background-darker-80: #000000;
+  --eighty-percent-black: #000000;
+
+  --primary-button: #61afef;
+  --primary-active: #324b63;
+  --secondary-button: #c678dd;
+  --success-button: #98c379;
+  --tertiary-button: #c678dd;
+  --install-button: #61afef;
+  --disabled-button: #3e4451;
+  --disabled-button-overlay: #161b25;
+
+  --navbar-active: #324b63;
+  --navbar-inactive: #61afef;
+
+  --gamecard-title-color: #61afef;
+
+  /* On-Screen-Keyboard + gefuehrter Tour, fehlten im Community-Template */
+  --osk-background: #000000;
+  --osk-button-background: #0e1219;
+  --osk-button-border: #3e4451;
+
+  --text-log: #61afef;
+
+  --tour-popup-background: #0e1219;
+  --tour-popup-title: #cdd4e1;
+  --tour-popup-skip-color: #61afef;
+  --tour-popup-skip-color-hover: #61afef;
+  --tour-bullet-active: #61afef;
+  --tour-bullet-inactive: #3e4451;
+}

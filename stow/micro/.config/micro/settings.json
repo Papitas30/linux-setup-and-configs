@@ -11,5 +11,5 @@
     "tabhighlight": true,
     "tabreverse": false,
     "wordwrap": true,
-    "clipboard": "external"
+    "clipboard": "terminal"
 }

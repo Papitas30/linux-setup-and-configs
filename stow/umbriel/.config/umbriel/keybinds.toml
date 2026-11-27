@@ -24,7 +24,7 @@
 "Mod+Escape" = "spawn noctalia msg panel-toggle session"
 
 # Volume & brightness
-"Mod+Period" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SOURCE@ $(wpctl get-volume @DEFAULT_AUDIO_SOURCE@ | awk '{print ($2<0.02?0.50:0.01)}')", repeat = false}
+"Mod+Period" = { action = "spawn wpctl set-volume @DEFAULT_AUDIO_SOURCE@ $(wpctl get-volume @DEFAULT_AUDIO_SOURCE@ | awk '{print ($2<0.02?0.80:0.01)}')", repeat = false}
 "XF86AudioRaiseVolume" = "spawn noctalia msg volume-up 2" 
 "XF86AudioLowerVolume" = "spawn noctalia msg volume-down 2"
 "XF86AudioMute" = { action = "spawn noctalia msg volume-mute", repeat = false }
