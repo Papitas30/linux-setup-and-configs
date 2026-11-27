@@ -1,10 +1,10 @@
-config_version = 16
+config_version = 20
 
 [audio]
 enable_sounds = true
 
 [bar.default]
-background_opacity = 0.27000000000000002
+background_opacity = 0.27
 capsule = true
 capsule_border = "shadow"
 capsule_fill = "surface"
@@ -38,7 +38,7 @@ widget_spacing = 4
     padding = 8.0
 
 [brightness]
-minimum_brightness = 0.0099999997764825821
+minimum_brightness = 0.009999999776482582
 sync_all_monitors = true
 
 [control_center]
@@ -182,7 +182,7 @@ widget_order = [ "lockscreen-login-box@WL-1", "lockscreen-login-box@winit", "loc
     box_height = 196.0
     box_width = 720.0
     cx = 960.0
-    cy = 931.00006103515625
+    cy = 931.0000610351562
     output = "winit"
     placement_height = 1050.0
     placement_width = 1920.0
@@ -214,11 +214,11 @@ temperature_night = 6000
 use_weather_location = false
 
 [notification]
-background_opacity = 0.80000000000000004
+background_opacity = 0.8
 layer = "overlay"
 
 [osd]
-background_opacity = 0.99999997764825821
+background_opacity = 0.9999999776482582
 keyboard_layout = false
 lock_keys = false
 offset_y = 12.0
@@ -262,7 +262,6 @@ lang = "en"
 polkit_agent = true
 settings_show_advanced = true
 settings_window_translucent = true
-telemetry_enabled = true
 time_format = "%I:%M %p"
 
     [shell.animation]
@@ -320,7 +319,7 @@ time_format = "%I:%M %p"
     variant = "default"
 
     [shell.shadow]
-    alpha = 0.59999998658895493
+    alpha = 0.5999999865889549
 
 [theme]
 builtin = "Catppuccin"

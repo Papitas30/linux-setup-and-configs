@@ -10,5 +10,6 @@
     "softwrap": true,
     "tabhighlight": true,
     "tabreverse": false,
-    "wordwrap": true
+    "wordwrap": true,
+    "clipboard": "external"
 }

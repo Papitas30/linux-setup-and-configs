@@ -1,0 +1,10 @@
+{
+  "Applications": [
+    "/usr/share/applications/heroic.desktop",
+    "/home/diego/.local/share/applications/sourcegit.desktop",
+    "/var/lib/flatpak/exports/share/applications/org.vinegarhq.Sober.desktop",
+    "/usr/share/applications/nwg-look.desktop",
+    "desktop-action:71:/var/lib/flatpak/exports/share/applications/org.vinegarhq.Sober.desktop:open-settings",
+    "/usr/share/applications/helium.desktop"
+  ]
+}

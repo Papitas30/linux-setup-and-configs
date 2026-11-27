@@ -1,7 +1,5 @@
 export PATH="$HOME/.local/bin/:$PATH"
 export EDITOR="micro"
-export ANV_DEBUG=video-decode,video-encode
-
 alias sudo='sudo '
 alias nano="micro"
 alias ls="ls -A"
@@ -43,7 +41,6 @@ repos=(
 	olets/zsh-abbr
  	Aloxaf/fzf-tab
  	Giammarco-Ferranti/deja
- 	michel-kraemer/zsh-patina
- 	merdanturan/spacue
+ 	michel-kraemer/zsh-patina 	
 )
 plugin-load $repos

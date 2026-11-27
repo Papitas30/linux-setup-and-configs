@@ -12,7 +12,7 @@
 
 # Applications
 "Mod+T" = { action = "spawn foot", repeat = false }
-"Mod+F1" = { action = "spawn librewolf", repeat = false }
+"Mod+F1" = { action = "spawn helium-browser", repeat = false }
 "Mod+F2" = { action = "spawn thunar", repeat = false }
 
 # Noctalia 

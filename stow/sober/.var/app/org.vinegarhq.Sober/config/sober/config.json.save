@@ -1,0 +1,62 @@
+// !!! STOP !!!
+// This file is not meant to be edited by hand unless you know what you're doing. You are encouraged to use the settings menu instead (Right click Sober in your apps menu, then hit "Settings")
+// You can prevent Sober from launching by improperly formatting this file's JSON, or possibly mess up the Roblox engine by toggling certain flags intended for Roblox engineers.
+// **If you got Fastflags from an FFlag guide, Reddit post, AI model, or a YouTuber, you shouldn't be here, and the FFlags provided are likely made up. We will not provide support for any bugs caused by Fastflag usage.**
+// Incase you mess up, you can reset this file by deleting it. It will be recreated the next time you launch Sober.
+// -------------------------------------------
+// Documentation is available at https://vinegarhq.org/Sober/Configuration/index.html - We encourage you to read it before toggling anything.
+{
+    "allow_gamepad_permission": false,
+    "close_on_leave": false,
+    "discord_rpc_enabled": false,
+    "discord_rpc_show_join_button": false,
+    "enable_gamemode": true,
+    "enable_hidpi": true,
+    "fflags": {
+        "DFFlagDebugPauseVoxelizer": true,
+        "DFFlagTextureQualityOverrideEnabled": true,
+        "DFIntCSGLevelOfDetailSwitchingDistance": 10,
+        "DFIntCSGLevelOfDetailSwitchingDistanceL12": 30,
+        "DFIntCSGLevelOfDetailSwitchingDistanceL23": 50,
+        "DFIntCSGLevelOfDetailSwitchingDistanceL34": 80,
+        "DFIntDebugFRMQualityLevelOverride": 0,
+        "DFIntTextureQualityOverride": 3,
+        "FFlagExample": true,
+        "FIntDebugForceMSAASamples": 2,
+        "FIntFRMMaxGrassDistance": 0,
+        "FIntFRMMinGrassDistance": 0
+    },
+    "graphics_optimization_mode": "performance",
+    "server_location_indicator_enabled": false,
+    "touch_mode": "off",
+    "use_console_experience": false,
+    "use_libsecret": false,
+    "use_opengl": false
+}
+{                                                                                                      
+ 9     "allow_gamepad_permission": false,                                                                 
+10     "close_on_leave": false,                                                                           
+11     "discord_rpc_enabled": false,                                                                      
+12     "discord_rpc_show_join_button": false,                                                             
+13     "enable_gamemode": true,                                                                           
+14     "enable_hidpi": true,                                                                              
+15     "fflags": {                                                                                        
+16         "DFFlagTextureQualityOverrideEnabled": true,                                                   
+17         "DFIntTextureQualityOverride": 3,                                                              
+18         "FIntDebugForceMSAASamples": 2,                                                                
+19         "DFFlagDebugPauseVoxelizer": true,                                                             
+20         "DFIntCSGLevelOfDetailSwitchingDistance": 10,                                                  
+21         "DFIntCSGLevelOfDetailSwitchingDistanceL12": 30,                                               
+22         "DFIntCSGLevelOfDetailSwitchingDistanceL23": 50,                                               
+23         "DFIntCSGLevelOfDetailSwitchingDistanceL34": 80,                                               
+24         "FIntFRMMinGrassDistance": 0,                                                                  
+25         "FIntFRMMaxGrassDistance": 0,                                                                  
+26         "DFIntDebugFRMQualityLevelOverride": 0                                                         
+27     },                                                                                                 
+28     "graphics_optimization_mode": "performance",                                                       
+29     "server_location_indicator_enabled": false,                                                        
+30     "touch_mode": "off",                                                                               
+31     "use_console_experience": false,                                                                   
+32     "use_libsecret": false,                                                                            
+33     "use_opengl": false                                                                                
+34 }
