@@ -1,5 +1,6 @@
 export PATH="$HOME/.local/bin/:$PATH"
 export EDITOR="micro"
+export ANV_DEBUG=video-decode,video-encode
 alias sudo='sudo '
 alias nano="micro"
 alias ls="ls -A"
@@ -28,10 +29,7 @@ ABBR_USER_ABBREVIATIONS_FILE=~/.abbr
 ABBR_SET_EXPANSION_CURSOR=1
 DEJA_HIGHLIGHT_STYLE='fg=110'
 DEJA_CYCLE_KEY='^[[Z' 
-SPACUE_NATIVE=1
-SPACUE_COMPINIT=0
-SPACUE_DISABLED="sudo"
-SPACUE_MAX=50
+
 # Plugins
 ZPLUGINDIR=$HOME/zsh-plugins
 source $ZPLUGINDIR/zsh-unplugged/zsh-unplugged.zsh

@@ -13,6 +13,7 @@ capsule_padding = 8.0
 center = [ "taskbar", "recorder" ]
 concave_edge_corners = false
 end = [ "notifications", "group:g2", "tray", "session" ]
+layer = "auto"
 margin_ends = 0
 padding = 8
 panel_overlap = 0
@@ -22,7 +23,11 @@ thickness = 30
 widget_spacing = 4
 
     [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
     border = "shadow"
+    border_width = 1.0
+    enabled = true
     fill = "surface"
     id = "g1"
     members = [ "cpu", "ram", "temp", "network_rx", "network_tx" ]
@@ -30,12 +35,20 @@ widget_spacing = 4
     padding = 8.0
 
     [[bar.default.capsule_group]]
+    accordion = false
+    accordion_direction = "end"
     border = "shadow"
+    border_width = 1.0
+    enabled = true
     fill = "surface"
     id = "g2"
     members = [ "input_volume", "1", "volume", "1", "brightness", "1", "battery" ]
     opacity = 1.0
     padding = 8.0
+
+[bluetooth]
+connect_when_enabled = true
+connection_notifications = true
 
 [brightness]
 minimum_brightness = 0.009999999776482582
@@ -43,6 +56,7 @@ sync_all_monitors = true
 
 [control_center]
 hidden_tabs = [ "monitor", "weather", "calendar", "screen-time" ]
+show_avatar_border = false
 sidebar_section = "none"
 width = 800
 
@@ -73,15 +87,16 @@ widget_order = []
 [dock]
 background_opacity = 0.19999999552965164
 concave_edge_corners = false
+cross_axis_padding = 4
 enabled = true
-icon_size = 52
+icon_size = 56
 inactive_opacity = 1.0
 inactive_scale = 1.0
 item_spacing = 2
 launcher_icon = "home"
 launcher_position = "start"
 magnification_scale = 1.2000000029802322
-main_axis_padding = 8
+main_axis_padding = 12
 padding = 4
 pinned = [ "librewolf", "org.vinegarhq.Sober", "thunar", "org.prismlauncher.PrismLauncher", "heroic" ]
 radius = 80
@@ -253,13 +268,14 @@ video_quality = "ultra"
 enabled = [ "noctalia/screen_recorder", "liamwh/emoji-picker", "thaer99ob/default-apps" ]
 
 [shell]
-clipboard_auto_paste = "ctrl_v"
+avatar_path = "/home/diego/Pictures/wiwiwowo67_2026-10-27_7701550275240234253_1.jpg"
 clipboard_history_max_entries = 100.0
 corner_radius_scale = 0.0
 date_format = "%A, %b %d"
 font_family = "Noto Sans Mono"
 lang = "en"
 polkit_agent = true
+settings_expand_all_groups = true
 settings_window_translucent = true
 time_format = "%I:%M %p"
 
@@ -277,15 +293,25 @@ time_format = "%I:%M %p"
         [shell.launcher.providers.emoji]
         global = true
 
+        [shell.launcher.providers.panels]
+        global = false
+
+        [shell.launcher.providers.session]
+        global = true
+
     [shell.panel]
     clipboard_placement = "attached"
     open_near_click_control_center = true
     open_near_click_wallpaper = true
     session_position = "center"
-    transparency_mode = "soft"
+    transparency_mode = "glass"
 
     [shell.screenshot]
+    confirm_region = true
     copy_to_clipboard = true
+    region_dim_opacity = 0.4999999888241291
+    region_modifier = "ctrl"
+    remember_last_region = true
 
     [[shell.session.actions]]
     action = "shutdown"
@@ -319,6 +345,14 @@ time_format = "%I:%M %p"
 
     [shell.shadow]
     alpha = 0.5999999865889549
+
+[system.monitor]
+cpu_temp_critical_threshold = 80
+cpu_usage_activity_threshold = 60
+cpu_usage_critical_threshold = 80
+net_rx_critical_threshold = 10.0
+net_tx_critical_threshold = 10.0
+ram_pct_critical_threshold = 80
 
 [theme]
 builtin = "Catppuccin"
@@ -386,6 +420,7 @@ tooltip_format = "%I:%M %SS"
 capsule = true
 display = "text"
 label_min_width = 26.0
+show_value = false
 
 [widget.input_volume]
 capsule = true
@@ -395,11 +430,13 @@ capsule_group = "Other"
 display = "graph"
 label_min_width = 20
 show_label = false
+show_value = false
 
 [widget.network_tx]
 display = "graph"
 label_min_width = 20
 show_label = false
+show_value = false
 
 [widget.notifications]
 capsule = true
@@ -409,6 +446,7 @@ capsule = true
 capsule_group = "Monitor"
 display = "text"
 label_min_width = 27.0
+show_value = false
 stat = "ram_pct"
 
 [widget.recorder]
@@ -422,6 +460,7 @@ capsule = true
 capsule_group = "Monitor"
 display = "text"
 label_min_width = 27.0
+show_value = false
 
 [widget.tray]
 capsule = true

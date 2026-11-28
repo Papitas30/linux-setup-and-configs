@@ -1,9 +1,0 @@
-[plugin_store]
-sort = "updated_at_desc"
-
-[security_migrations]
-calendar_credentials_v1 = true
-
-[theme_templates]
-applied_builtin_ids = "foot gtk3 gtk4 kcolorscheme niri qt umbriel"
-applied_community_ids = "discord fastfetch fzf heroiclauncher micro prismlauncher steam thunar"
